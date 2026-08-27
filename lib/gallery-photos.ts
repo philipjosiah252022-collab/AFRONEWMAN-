@@ -1,0 +1,15 @@
+export const photos = [
+  { src: "/images/new_1.jpg", caption: "A mother supported during her maternity ward stay" },
+  { src: "/images/new_2.jpg", caption: "Foundation visit to a family at the Children's Surgical Ward" },
+  { src: "/images/new_3.jpg", caption: "Team members with a family after ward support" },
+  { src: "/images/site_1.jpg", caption: "Bedside visit and prayer with a new mother" },
+  { src: "/images/site_2.jpg", caption: "Care package handover on the maternity ward" },
+  { src: "/images/site_3.jpg", caption: "Mother and newborn receiving foundation support" },
+  { src: "/images/site_4.jpg", caption: "Family gathered outside the Children's Surgical Ward" },
+  { src: "/images/site_5.jpg", caption: "Community outreach visit" },
+  { src: "/images/site_7.jpg", caption: "Early childhood health screening initiative" },
+  { src: "/images/site_8.jpg", caption: "Distribution of baby essentials" },
+  { src: "/images/site_9.jpg", caption: "Foundation team on an outreach visit" },
+  { src: "/images/site_11.jpg", caption: "A mother and child supported by the foundation" },
+  { src: "/images/site_13.jpg", caption: "Follow-up visit with a supported family" },
+];
