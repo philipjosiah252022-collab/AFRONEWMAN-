@@ -1,8 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import { HeartHandshake, Stethoscope, Baby, Users, ArrowRight } from "lucide-react";
-import { site } from "@/lib/site-config";
+import { site, memorialPhotos } from "@/lib/site-config";
 import Testimonials from "@/components/Testimonials";
+import HeroSlideshow from "@/components/HeroSlideshow";
 import { posts } from "@/lib/posts";
 
 const stats = [
@@ -38,6 +39,9 @@ export default function HomePage() {
     <>
       {/* HERO */}
       <section className="relative overflow-hidden bg-gradient-to-b from-forest-dark via-forest to-forest-mid px-6 pb-16 pt-20 text-center text-white">
+        <HeroSlideshow photos={memorialPhotos} />
+        <div className="absolute inset-0 bg-gradient-to-b from-forest-dark/80 via-forest/75 to-forest-mid/90" />
+        <div className="relative">
         <span className="mb-4 block text-3xl text-gold">✝</span>
         <h1 className="mx-auto max-w-3xl font-display text-4xl leading-tight md:text-5xl">
           Serving <em className="text-gold not-italic font-medium italic">
@@ -68,6 +72,13 @@ export default function HomePage() {
           >
             Our Programs
           </Link>
+          <Link
+            href="/impact"
+            className="rounded-sm border border-white/40 px-7 py-3 text-xs font-bold uppercase tracking-[0.1em] text-white hover:border-gold hover:text-gold"
+          >
+            See Our Impact
+          </Link>
+        </div>
         </div>
       </section>
 

@@ -54,6 +54,66 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* IN LOVING MEMORY */}
+      <section className="bg-forest px-6 py-16 text-white">
+        <div className="container-page grid gap-10 md:grid-cols-2 md:items-center">
+          <div className="order-2 overflow-hidden rounded-sm border-l-4 border-gold md:order-1">
+            <div className="relative h-96 w-full">
+              <Image
+                src="/images/memorial/mama-2.jpg"
+                alt="Ms. Gladys Aforo"
+                fill
+                className="object-cover object-top"
+              />
+            </div>
+          </div>
+          <div className="order-1 md:order-2">
+            <span className="section-label text-gold/90">In Loving Memory</span>
+            <h2 className="mt-2 font-display text-3xl">
+              Mama Gladys, Our Angel
+            </h2>
+            <div className="my-5 divider" />
+            <div className="space-y-4 text-sm leading-relaxed text-white/85">
+              <p>
+                My beloved Grandma was the heart of our family. No matter how busy
+                life became or how far apart we drifted, she made sure we never lost
+                sight of what mattered most — family. She kept us together with
+                laughter and joy, yet she was also a strict disciplinarian who taught
+                us the difference between right and wrong.
+              </p>
+              <p>
+                Amira, her beloved granddaughter, was tied to her apron strings and
+                never lacked for anything. Mama devoted her entire life to raising
+                her, at any cost. To everyone, she was &ldquo;Mama&apos;s last
+                born,&rdquo; and she protected her with all her might until the very
+                end.
+              </p>
+              <p>
+                At this point, the only thing that will bring me peace is to honor
+                you — even in your passing — through the Gladys Aforo Foundation,
+                created to bring hope, joy, and life to babies and young children
+                through the love of Jesus Christ, just as you did for me and my very
+                young mother, who struggled to come to terms with all her hardships
+                and suffering.
+              </p>
+              <blockquote className="border-l-4 border-gold bg-white/5 px-5 py-4 font-display italic text-white">
+                To you, Mama, my very own angel — thank you. I will always love you,
+                even in death. Not a day goes by that I don&apos;t think of you. I am
+                so proud of everything you achieved and of the transformation you
+                brought to my life.
+              </blockquote>
+              <p className="font-display text-base italic text-gold">
+                Mama, this is your foundation. I promise you — your legacy and your
+                name will live on forever.
+              </p>
+              <p className="font-semibold text-white">
+                Mama, you gave up everything, just so I could be comfortable.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* MISSION / VISION */}
       <section className="px-6 py-16">
         <div className="container-page">

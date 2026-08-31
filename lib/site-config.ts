@@ -31,3 +31,11 @@ export const site = {
     { href: "/contact", label: "Contact" },
   ],
 };
+
+// Photos of Ms. Gladys Aforo used in the homepage hero slideshow.
+// Kept as a simple array so an admin panel can later add more entries
+// (e.g. from a database) without changing how the slideshow itself works.
+export const memorialPhotos = [
+  { src: "/images/memorial/mama-1.jpg", alt: "Ms. Gladys Aforo smiling at home" },
+  { src: "/images/memorial/mama-2.jpg", alt: "Ms. Gladys Aforo smiling among family" },
+];
